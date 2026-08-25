@@ -1,3 +1,6 @@
 {
+  "/contact/page": "app/contact/page.js",
+  "/book-a-demo/page": "app/book-a-demo/page.js",
+  "/become-a-partner/page": "app/become-a-partner/page.js",
   "/page": "app/page.js"
 }

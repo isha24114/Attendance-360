@@ -1,4 +1,4 @@
-// File: C:\Users\Dell\Downloads\attendance360-v5\attendance360\app\layout.js
+// File: C:\Users\chaud\Desktop\Attendance-360\app\layout.js
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

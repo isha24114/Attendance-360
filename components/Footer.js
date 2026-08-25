@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const LINKS = [
@@ -16,22 +17,13 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-10">
           <div className="max-w-xs">
             <div className="flex items-center gap-2.5 mb-4">
-              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden>
-                <circle cx="24" cy="24" r="23" fill="url(#flg)" />
-                <circle cx="24" cy="24" r="14" stroke="white" strokeWidth="2.2" opacity="0.9" />
-                <circle cx="24" cy="24" r="7" stroke="white" strokeWidth="2" opacity="0.7" />
-                <circle cx="24" cy="24" r="2.5" fill="white" />
-                <defs>
-                  <linearGradient id="flg" x1="0" y1="0" x2="48" y2="48">
-                    <stop stopColor="#8582F2" />
-                    <stop offset="0.5" stopColor="#4E46D7" />
-                    <stop offset="1" stopColor="#403CB5" />
-                  </linearGradient>
-                </defs>
-              </svg>
-              <span className="font-bold text-lg tracking-tight">
-                Attendance<span className="text-[#B9B7FF]">360</span>
-              </span>
+              <Image 
+                src="/logo.png" 
+                alt="Attendance 360" 
+                width={120} 
+                height={120} 
+                className="h-16 w-auto object-contain" 
+              />
             </div>
             <p className="text-sm text-white/55 leading-relaxed">
               Attendance 360 — A Krazio Cloud Company

@@ -183,38 +183,76 @@ export default function HomePage() {
 
               {/* Hero visual + photo card */}
               <div className="relative flex items-center justify-center lg:justify-end anim-fade-up" style={{ animationDelay: "0.12s" }}>
-                <div className="orbit-ring anim-orbit hidden md:block" style={{ width: 440, height: 210, top: "48%", left: "50%", marginLeft: -220, marginTop: -105 }} />
-                <div className="orbit-ring anim-orbit-rev hidden md:block" style={{ width: 370, height: 170, top: "50%", left: "50%", marginLeft: -185, marginTop: -85, borderColor: "var(--color-primary-pale)", opacity: 0.35 }} />
+                <div className="axis-3d hidden md:block">
+                  <div className="axis-ring-3d" />
 
-                <div className="absolute hidden md:block anim-float-c" style={{ top: "22%", right: "4%", width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #8582F2, #4E46D7)", boxShadow: "0 4px 16px rgba(78,70,215,0.4)" }} />
-                <div className="absolute hidden md:block anim-float-a" style={{ bottom: "18%", left: "2%", width: 30, height: 30, borderRadius: "50%", background: "linear-gradient(135deg, #B9B7FF, #8582F2)", boxShadow: "0 4px 12px rgba(133,130,242,0.35)" }} />
-
-                <div className="hero-photo-card relative overflow-hidden">
-                  <div className="absolute inset-0">
-                    <Image
-                      src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=900&q=80"
-                      alt="Modern workplace team"
-                      fill
-                      className="object-cover opacity-40"
-                      sizes="440px"
-                      priority
-                    />
-                    <div className="absolute inset-0" style={{ background: "linear-gradient(160deg, rgba(78,70,215,0.75) 0%, rgba(64,60,181,0.88) 100%)" }} />
-                  </div>
-                  <div className="absolute inset-0 flex flex-col items-center justify-center p-8 z-10">
-                    <div className="relative w-36 h-36 md:w-40 md:h-40 rounded-full border-2 border-white/30 flex items-center justify-center mb-5 backdrop-blur-sm bg-white/5">
-                      <div className="w-24 h-24 md:w-28 md:h-28 rounded-full border border-white/40 flex items-center justify-center">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                          <circle cx="24" cy="24" r="14" stroke="white" strokeWidth="2" opacity="0.95" />
-                          <circle cx="24" cy="24" r="7" stroke="white" strokeWidth="1.8" opacity="0.75" />
-                          <circle cx="24" cy="24" r="2.5" fill="white" />
-                        </svg>
+                  {/* Photo 1 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "0s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "0s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Avatar 1" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
                       </div>
                     </div>
-                    <p className="text-white text-center text-sm font-semibold tracking-wide">Live face recognition</p>
-                    <p className="text-white/55 text-center text-xs mt-1">on your existing CCTV</p>
                   </div>
-                  <div className="absolute left-10 right-10 h-[2px] anim-scan z-20" style={{ background: "linear-gradient(90deg, transparent, #B9B7FF, transparent)", boxShadow: "0 0 14px rgba(185,183,255,0.9)" }} />
+
+                  {/* Photo 2 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "-8s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "-8s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Avatar 2" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Photo 3 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "-16s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "-16s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&q=80" alt="Avatar 3" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                      </div>
+                    </div>
+                  </div>
+                  {/* Center Image intersecting the ring in 3D */}
+                  <div className="absolute top-[30%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[480px] flex items-center justify-center" style={{ transformStyle: 'preserve-3d', transform: 'rotateX(-68deg) rotateZ(12deg)' }}>
+                    <div className="relative w-full h-full pointer-events-auto flex justify-center scale-[1.2] md:scale-[1.25]">
+                      {/* Solid Blue Arch Background (Proper semi-circle, lowered so head is outside) */}
+                      <div className="absolute top-[140px] bottom-0 w-[320px] bg-[#065BAA] shadow-xl" style={{ borderRadius: '160px 160px 24px 24px' }} />
+
+                      {/* Girl Image (Scaled to break out of sides) */}
+                      <div className="absolute inset-0 z-10">
+                        <Image
+                          src="/girl-removebg-preview.png"
+                          alt="Hero"
+                          fill
+                          className="object-contain object-bottom scale-[1.2] origin-bottom"
+                          unoptimized
+                          priority
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Decorative floating blobs behind everything */}
+                <div className="absolute hidden md:block anim-float-c z-0" style={{ top: "22%", right: "4%", width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #8582F2, #4E46D7)", opacity: 0.5 }} />
+                <div className="absolute hidden md:block anim-float-a z-0" style={{ bottom: "18%", left: "2%", width: 30, height: 30, borderRadius: "50%", background: "linear-gradient(135deg, #B9B7FF, #8582F2)", opacity: 0.5 }} />
+
+                {/* Mobile fallback (since axis-3d is hidden on md) */}
+                <div className="relative overflow-visible md:hidden w-[320px] h-[400px] mx-auto mt-0 flex justify-center scale-[1.15]">
+                  {/* Solid Blue Arch Background (Proper semi-circle, lowered so head is outside) */}
+                  <div className="absolute top-[110px] bottom-0 w-[280px] bg-[#065BAA] shadow-xl" style={{ borderRadius: '140px 140px 20px 20px' }} />
+
+                  {/* Girl Image (Scaled to break out of sides) */}
+                  <div className="absolute inset-0 z-10">
+                    <Image
+                      src="/girl-removebg-preview.png"
+                      alt="Hero"
+                      fill
+                      className="object-contain object-bottom scale-[1.2] origin-bottom"
+                      unoptimized
+                      priority
+                    />
+                  </div>
                 </div>
               </div>
             </div>
