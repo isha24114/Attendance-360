@@ -183,6 +183,7 @@ export default function HomePage() {
 
               {/* Hero visual + photo card */}
               <div className="relative flex items-center justify-center lg:justify-end anim-fade-up" style={{ animationDelay: "0.12s" }}>
+<<<<<<< HEAD
                 <div className="orbit-ring anim-orbit hidden md:block" style={{ width: 440, height: 210, top: "48%", left: "50%", marginLeft: -220, marginTop: -105 }} />
                 <div className="orbit-ring anim-orbit-rev hidden md:block" style={{ width: 370, height: 170, top: "50%", left: "50%", marginLeft: -185, marginTop: -85, borderColor: "var(--color-primary-pale)", opacity: 0.35 }} />
 
@@ -215,6 +216,78 @@ export default function HomePage() {
                     <p className="text-white/55 text-center text-xs mt-1">on your existing CCTV</p>
                   </div>
                   <div className="absolute left-10 right-10 h-[2px] anim-scan z-20" style={{ background: "linear-gradient(90deg, transparent, #B9B7FF, transparent)", boxShadow: "0 0 14px rgba(185,183,255,0.9)" }} />
+=======
+                <div className="axis-3d hidden md:block">
+                  <div className="axis-ring-3d" />
+
+                  {/* Photo 1 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "0s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "0s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Avatar 1" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Photo 2 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "-8s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "-8s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Avatar 2" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Photo 3 */}
+                  <div className="axis-spinner-3d" style={{ animationDelay: "-16s" }}>
+                    <div className="axis-item-3d" style={{ animationDelay: "-16s" }}>
+                      <div className="axis-item-inner">
+                        <Image src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&q=80" alt="Avatar 3" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                      </div>
+                    </div>
+                  </div>
+                  {/* Center Image intersecting the ring in 3D */}
+                  <div className="absolute top-[30%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[480px] flex items-center justify-center" style={{ transformStyle: 'preserve-3d', transform: 'rotateX(-68deg) rotateZ(12deg)' }}>
+                    <div className="relative w-full h-full pointer-events-auto flex justify-center scale-[1.2] md:scale-[1.25]">
+                      {/* Solid Blue Arch Background (Proper semi-circle, lowered so head is outside) */}
+                      <div className="absolute top-[140px] bottom-0 w-[320px] bg-[#065BAA] shadow-xl" style={{ borderRadius: '160px 160px 24px 24px' }} />
+
+                      {/* Girl Image (Scaled to break out of sides) */}
+                      <div className="absolute inset-0 z-10">
+                        <Image
+                          src="/girl-removebg-preview.png"
+                          alt="Hero"
+                          fill
+                          className="object-contain object-bottom scale-[1.2] origin-bottom"
+                          unoptimized
+                          priority
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Decorative floating blobs behind everything */}
+                <div className="absolute hidden md:block anim-float-c z-0" style={{ top: "22%", right: "4%", width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #8582F2, #4E46D7)", opacity: 0.5 }} />
+                <div className="absolute hidden md:block anim-float-a z-0" style={{ bottom: "18%", left: "2%", width: 30, height: 30, borderRadius: "50%", background: "linear-gradient(135deg, #B9B7FF, #8582F2)", opacity: 0.5 }} />
+
+                {/* Mobile fallback (since axis-3d is hidden on md) */}
+                <div className="relative overflow-visible md:hidden w-[320px] h-[400px] mx-auto mt-0 flex justify-center scale-[1.15]">
+                  {/* Solid Blue Arch Background (Proper semi-circle, lowered so head is outside) */}
+                  <div className="absolute top-[110px] bottom-0 w-[280px] bg-[#065BAA] shadow-xl" style={{ borderRadius: '140px 140px 20px 20px' }} />
+
+                  {/* Girl Image (Scaled to break out of sides) */}
+                  <div className="absolute inset-0 z-10">
+                    <Image
+                      src="/girl-removebg-preview.png"
+                      alt="Hero"
+                      fill
+                      className="object-contain object-bottom scale-[1.2] origin-bottom"
+                      unoptimized
+                      priority
+                    />
+                  </div>
+>>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
                 </div>
               </div>
             </div>
@@ -256,7 +329,11 @@ export default function HomePage() {
 
               {/* Image panel — HRS style rounded card */}
               <div className="relative">
+<<<<<<< HEAD
                   <div className="relative w-full aspect-[4/5] max-w-[460px] mx-auto lg:ml-auto overflow-hidden" style={{ borderRadius: "40% 40% 24px 24px" }}>
+=======
+                <div className="relative w-full aspect-[4/5] max-w-[420px] mx-auto lg:ml-auto overflow-hidden" style={{ borderRadius: "40% 40% 24px 24px" }}>
+>>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
                   <Image
                     src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900&q=80"
                     alt="Campus corridor cameras"
@@ -356,6 +433,7 @@ export default function HomePage() {
           </div>
         </section>
 
+<<<<<<< HEAD
         {/* ===================== MID IMAGE BAND (HRS-style Overflow Banner) ===================== */}
         <section className="relative py-14 md:py-20 lg:py-24 bg-[var(--color-bg)] overflow-visible">
           <div
@@ -414,6 +492,29 @@ export default function HomePage() {
                   </div>
                 </div>
 
+=======
+        {/* ===================== MID IMAGE BAND (HRS-style) ===================== */}
+        <section className="relative overflow-hidden py-0" style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}>
+          <div className="container-site py-20 lg:py-28">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+              <div className="flex flex-col justify-center order-1">
+                <p className="text-sm font-semibold tracking-[0.14em] uppercase text-[#B9B7FF] mb-4">Why it matters</p>
+                <h2 className="text-2xl md:text-3xl font-bold text-white leading-tight mb-4 tracking-tight">
+                  Real-time attendance. Zero new hardware.
+                </h2>
+                <p className="text-white/70 text-[15px] leading-relaxed mb-8 max-w-md">
+                  Attendance 360 turns the cameras you already own into a live attendance system — with unregistered-face alerts and ERP sync built in.
+                </p>
+                <Link href="/book-a-demo" className="btn-primary !bg-white !text-[var(--color-primary)] hover:!bg-[#F0EFFF] self-start !shadow-none">
+                  Book a Free Demo <IconArrow />
+                </Link>
+              </div>
+              <div className="order-2">
+                <ShapeImagePanel
+                  src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&q=80"
+                  alt="Security and monitoring technology"
+                />
+>>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
               </div>
             </div>
           </div>
@@ -497,11 +598,19 @@ export default function HomePage() {
                 ].map((s) => (
                   <div
                     key={s.label}
+<<<<<<< HEAD
                     className="rounded-[20px] p-5 sm:p-7 md:p-8 text-center transition-transform hover:-translate-y-1 duration-300"
                     style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}
                   >
                     <p className="text-3xl md:text-4xl font-bold text-white mb-1 tracking-tight">{s.value}</p>
                     <p className="text-sm md:text-base text-white/65">{s.label}</p>
+=======
+                    className="rounded-[20px] p-6 text-center transition-transform hover:-translate-y-1 duration-300"
+                    style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}
+                  >
+                    <p className="text-2xl md:text-3xl font-bold text-white mb-1 tracking-tight">{s.value}</p>
+                    <p className="text-sm text-white/65">{s.label}</p>
+>>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
                   </div>
                 ))}
               </div>
