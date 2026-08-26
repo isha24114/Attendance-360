@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ShapeImagePanel from "@/components/ShapeImagePanel";
+import ImageTransition from "@/components/ImageTransition";
 
 /* ---- Icons ---- */
 function IconArrow() {
@@ -153,9 +154,9 @@ export default function HomePage() {
 
           {/* Brand shapes */}
           <div className="shape-deco shape-star anim-shape" style={{ width: 70, height: 70, top: "16%", left: "10%" }} />
-          <div className="shape-deco shape-diamond anim-shape-alt" style={{ width: 52, height: 52, top: "68%", right: "14%" }} />
+           <div className="shape-deco shape-star anim-shape-alt" style={{ width: 52, height: 52, top: "68%", right: "14%" }} />
           <div className="shape-deco shape-star anim-shape-alt" style={{ width: 40, height: 40, bottom: "18%", left: "20%" }} />
-          <div className="shape-deco shape-diamond anim-shape" style={{ width: 44, height: 44, top: "38%", right: "6%", animationDelay: "2s" }} />
+           <div className="shape-deco shape-star anim-shape" style={{ width: 44, height: 44, top: "38%", right: "6%", animationDelay: "2s" }} />
 
           <div className="container-site relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center py-16 lg:py-20">
@@ -183,40 +184,6 @@ export default function HomePage() {
 
               {/* Hero visual + photo card */}
               <div className="relative flex items-center justify-center lg:justify-end anim-fade-up" style={{ animationDelay: "0.12s" }}>
-<<<<<<< HEAD
-                <div className="orbit-ring anim-orbit hidden md:block" style={{ width: 440, height: 210, top: "48%", left: "50%", marginLeft: -220, marginTop: -105 }} />
-                <div className="orbit-ring anim-orbit-rev hidden md:block" style={{ width: 370, height: 170, top: "50%", left: "50%", marginLeft: -185, marginTop: -85, borderColor: "var(--color-primary-pale)", opacity: 0.35 }} />
-
-                <div className="absolute hidden md:block anim-float-c" style={{ top: "22%", right: "4%", width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #8582F2, #4E46D7)", boxShadow: "0 4px 16px rgba(78,70,215,0.4)" }} />
-                <div className="absolute hidden md:block anim-float-a" style={{ bottom: "18%", left: "2%", width: 30, height: 30, borderRadius: "50%", background: "linear-gradient(135deg, #B9B7FF, #8582F2)", boxShadow: "0 4px 12px rgba(133,130,242,0.35)" }} />
-
-                <div className="hero-photo-card relative overflow-hidden">
-                  <div className="absolute inset-0">
-                    <Image
-                      src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=900&q=80"
-                      alt="Modern workplace team"
-                      fill
-                      className="object-cover opacity-40"
-                      sizes="440px"
-                      priority
-                    />
-                    <div className="absolute inset-0" style={{ background: "linear-gradient(160deg, rgba(78,70,215,0.75) 0%, rgba(64,60,181,0.88) 100%)" }} />
-                  </div>
-                  <div className="absolute inset-0 flex flex-col items-center justify-center p-8 z-10">
-                    <div className="relative w-36 h-36 md:w-40 md:h-40 rounded-full border-2 border-white/30 flex items-center justify-center mb-5 backdrop-blur-sm bg-white/5">
-                      <div className="w-24 h-24 md:w-28 md:h-28 rounded-full border border-white/40 flex items-center justify-center">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                          <circle cx="24" cy="24" r="14" stroke="white" strokeWidth="2" opacity="0.95" />
-                          <circle cx="24" cy="24" r="7" stroke="white" strokeWidth="1.8" opacity="0.75" />
-                          <circle cx="24" cy="24" r="2.5" fill="white" />
-                        </svg>
-                      </div>
-                    </div>
-                    <p className="text-white text-center text-sm font-semibold tracking-wide">Live face recognition</p>
-                    <p className="text-white/55 text-center text-xs mt-1">on your existing CCTV</p>
-                  </div>
-                  <div className="absolute left-10 right-10 h-[2px] anim-scan z-20" style={{ background: "linear-gradient(90deg, transparent, #B9B7FF, transparent)", boxShadow: "0 0 14px rgba(185,183,255,0.9)" }} />
-=======
                 <div className="axis-3d hidden md:block">
                   <div className="axis-ring-3d" />
 
@@ -224,7 +191,7 @@ export default function HomePage() {
                   <div className="axis-spinner-3d" style={{ animationDelay: "0s" }}>
                     <div className="axis-item-3d" style={{ animationDelay: "0s" }}>
                       <div className="axis-item-inner">
-                        <Image src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Avatar 1" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                        <Image src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Avatar 1" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" unoptimized />
                       </div>
                     </div>
                   </div>
@@ -233,7 +200,7 @@ export default function HomePage() {
                   <div className="axis-spinner-3d" style={{ animationDelay: "-8s" }}>
                     <div className="axis-item-3d" style={{ animationDelay: "-8s" }}>
                       <div className="axis-item-inner">
-                        <Image src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Avatar 2" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                        <Image src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Avatar 2" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" unoptimized />
                       </div>
                     </div>
                   </div>
@@ -242,7 +209,7 @@ export default function HomePage() {
                   <div className="axis-spinner-3d" style={{ animationDelay: "-16s" }}>
                     <div className="axis-item-3d" style={{ animationDelay: "-16s" }}>
                       <div className="axis-item-inner">
-                        <Image src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&q=80" alt="Avatar 3" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" />
+                        <Image src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&q=80" alt="Avatar 3" width={48} height={48} className="rounded-full shadow-lg border-2 border-white object-cover w-full h-full" unoptimized />
                       </div>
                     </div>
                   </div>
@@ -287,7 +254,6 @@ export default function HomePage() {
                       priority
                     />
                   </div>
->>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
                 </div>
               </div>
             </div>
@@ -306,7 +272,7 @@ export default function HomePage() {
         {/* ===================== PROBLEM + IMAGE ===================== */}
         <section className="section-y relative overflow-hidden">
           <div className="bubble anim-float-b" style={{ width: 240, height: 240, top: "5%", right: "-5%", background: "radial-gradient(circle, rgba(185,183,255,0.35) 0%, transparent 70%)" }} />
-          <div className="shape-deco shape-diamond anim-shape" style={{ width: 72, height: 72, bottom: "12%", left: "3%" }} />
+           <div className="shape-deco shape-star anim-shape" style={{ width: 72, height: 72, bottom: "12%", left: "3%" }} />
 
           <div className="container-site relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -328,17 +294,27 @@ export default function HomePage() {
               </div>
 
               {/* Image panel — HRS style rounded card */}
-              <div className="relative">
-<<<<<<< HEAD
-                  <div className="relative w-full aspect-[4/5] max-w-[460px] mx-auto lg:ml-auto overflow-hidden" style={{ borderRadius: "40% 40% 24px 24px" }}>
-=======
+              <div className="relative img-bubble-wrap">
+                {/* Large organic blob — coral/pink */}
+                <div className="img-bubble-blob anim-blob-morph" style={{ width: 420, height: 420, top: "-20%", left: "-24%", background: "linear-gradient(135deg, rgba(255,107,107,0.35) 0%, rgba(255,180,180,0.15) 60%, transparent 80%)", animationDelay: "0s" }} />
+                {/* Medium organic blob — teal */}
+                <div className="img-bubble-blob anim-blob-morph-alt" style={{ width: 300, height: 300, bottom: "-8%", right: "-22%", background: "linear-gradient(225deg, rgba(78,205,196,0.3) 0%, rgba(126,221,214,0.12) 55%, transparent 78%)", animationDelay: "2s" }} />
+                {/* Accent circle — purple */}
+                <div className="img-bubble-circle anim-bubble-drift" style={{ width: 180, height: 180, top: "10%", right: "-10%", background: "radial-gradient(circle, rgba(185,183,255,0.4) 0%, rgba(133,130,242,0.1) 60%, transparent 80%)" }} />
+                {/* Glass bubble */}
+                <div className="img-bubble-glass anim-bubble-drift-alt" style={{ width: 100, height: 100, top: "-8%", right: "5%", background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.15)" }} />
+                {/* Orbit ring */}
+                <div className="img-bubble-ring anim-ring-spin" style={{ width: 520, height: 520, top: "-30%", left: "-32%", borderColor: "rgba(255,107,107,0.18)" }} />
+                {/* Colored dots */}
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 18, height: 18, top: "2%", right: "0%", background: "linear-gradient(135deg, #FF6B6B, #FFB4B4)", boxShadow: "0 0 12px rgba(255,107,107,0.4)", animationDelay: "0s" }} />
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 14, height: 14, bottom: "12%", left: "-2%", background: "linear-gradient(135deg, #4ECDC4, #7EDDD6)", boxShadow: "0 0 10px rgba(78,205,196,0.4)", animationDelay: "0.8s" }} />
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 10, height: 10, top: "40%", right: "6%", background: "linear-gradient(135deg, #FFD93D, #FFE88D)", boxShadow: "0 0 8px rgba(255,217,61,0.4)", animationDelay: "1.6s" }} />
+
                 <div className="relative w-full aspect-[4/5] max-w-[420px] mx-auto lg:ml-auto overflow-hidden" style={{ borderRadius: "40% 40% 24px 24px" }}>
->>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
-                  <Image
+                  <ImageTransition
                     src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900&q=80"
                     alt="Campus corridor cameras"
-                    fill
-                    className="object-cover"
+                    className="absolute inset-0 w-full h-full"
                     sizes="420px"
                   />
                   <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(22,23,27,0.35) 0%, transparent 50%)" }} />
@@ -366,13 +342,27 @@ export default function HomePage() {
           <div className="container-site relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               {/* Image left */}
-              <div className="relative order-2 lg:order-1">
+              <div className="relative order-2 lg:order-1 img-bubble-wrap">
+                {/* Large organic blob — teal */}
+                <div className="img-bubble-blob anim-blob-morph-alt" style={{ width: 400, height: 400, top: "-18%", right: "-24%", background: "linear-gradient(315deg, rgba(78,205,196,0.35) 0%, rgba(126,221,214,0.12) 55%, transparent 78%)", animationDelay: "1s" }} />
+                {/* Medium organic blob — amber */}
+                <div className="img-bubble-blob anim-blob-morph" style={{ width: 320, height: 320, bottom: "-12%", left: "-22%", background: "linear-gradient(45deg, rgba(255,217,61,0.28) 0%, rgba(255,232,141,0.1) 55%, transparent 78%)", animationDelay: "3s" }} />
+                {/* Accent circle — purple */}
+                <div className="img-bubble-circle anim-bubble-drift-alt" style={{ width: 160, height: 160, top: "8%", left: "-8%", background: "radial-gradient(circle, rgba(185,183,255,0.35) 0%, rgba(133,130,242,0.08) 60%, transparent 80%)" }} />
+                {/* Glass bubble */}
+                <div className="img-bubble-glass anim-bubble-drift" style={{ width: 90, height: 90, bottom: "5%", right: "2%", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)" }} />
+                {/* Orbit ring */}
+                <div className="img-bubble-ring anim-ring-spin" style={{ width: 500, height: 500, top: "-24%", right: "-30%", borderColor: "rgba(78,205,196,0.18)", animationDirection: "reverse" }} />
+                {/* Colored dots */}
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 16, height: 16, top: "4%", left: "2%", background: "linear-gradient(135deg, #4ECDC4, #7EDDD6)", boxShadow: "0 0 12px rgba(78,205,196,0.4)", animationDelay: "0.5s" }} />
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 12, height: 12, bottom: "10%", right: "3%", background: "linear-gradient(135deg, #FFD93D, #FFE88D)", boxShadow: "0 0 10px rgba(255,217,61,0.4)", animationDelay: "1.3s" }} />
+                <div className="img-bubble-dot anim-dot-pulse" style={{ width: 10, height: 10, top: "35%", right: "8%", background: "linear-gradient(135deg, #FF6B6B, #FFB4B4)", boxShadow: "0 0 8px rgba(255,107,107,0.4)", animationDelay: "2.1s" }} />
+
                 <div className="relative w-full aspect-[5/4] overflow-hidden rounded-[28px] shadow-lg">
-                  <Image
+                  <ImageTransition
                     src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80"
                     alt="AI computer vision technology"
-                    fill
-                    className="object-cover"
+                    className="absolute inset-0 w-full h-full"
                     sizes="560px"
                   />
                   <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(78,70,215,0.15) 0%, transparent 60%)" }} />
@@ -433,7 +423,6 @@ export default function HomePage() {
           </div>
         </section>
 
-<<<<<<< HEAD
         {/* ===================== MID IMAGE BAND (HRS-style Overflow Banner) ===================== */}
         <section className="relative py-14 md:py-20 lg:py-24 bg-[var(--color-bg)] overflow-visible">
           <div
@@ -476,45 +465,31 @@ export default function HomePage() {
 
                 {/* Right Column: Prominent Overhanging Image with HRS-style curve */}
                 <div className="lg:col-span-5 relative flex justify-center lg:justify-end mt-4 lg:mt-0">
-                  <div className="relative w-full max-w-[460px] lg:max-w-[500px] -mt-4 sm:-mt-6 lg:-mt-32 lg:-mb-24">
+                  <div className="relative w-full max-w-[460px] lg:max-w-[500px] -mt-4 sm:-mt-6 lg:-mt-32 lg:-mb-24 img-bubble-wrap">
+                    {/* Large organic blob — coral/pink */}
+                    <div className="img-bubble-blob anim-blob-morph" style={{ width: 460, height: 460, top: "-22%", right: "-26%", background: "linear-gradient(135deg, rgba(255,107,107,0.3) 0%, rgba(255,180,180,0.1) 55%, transparent 78%)", animationDelay: "0.5s" }} />
+                    {/* Medium organic blob — teal */}
+                    <div className="img-bubble-blob anim-blob-morph-alt" style={{ width: 340, height: 340, bottom: "-4%", left: "-28%", background: "linear-gradient(225deg, rgba(78,205,196,0.25) 0%, rgba(126,221,214,0.08) 55%, transparent 78%)", animationDelay: "2.5s" }} />
+                    {/* Glass bubble */}
+                    <div className="img-bubble-glass anim-bubble-drift" style={{ width: 80, height: 80, top: "0%", left: "4%", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)" }} />
+                    {/* Orbit ring */}
+                    <div className="img-bubble-ring anim-ring-spin" style={{ width: 560, height: 560, top: "-30%", right: "-32%", borderColor: "rgba(255,107,107,0.15)" }} />
+                    {/* Colored dots */}
+                    <div className="img-bubble-dot anim-dot-pulse" style={{ width: 16, height: 16, top: "1%", left: "5%", background: "linear-gradient(135deg, #FFD93D, #FFE88D)", boxShadow: "0 0 10px rgba(255,217,61,0.4)", animationDelay: "0.3s" }} />
+                    <div className="img-bubble-dot anim-dot-pulse" style={{ width: 12, height: 12, bottom: "10%", right: "2%", background: "linear-gradient(135deg, #FF6B6B, #FFB4B4)", boxShadow: "0 0 10px rgba(255,107,107,0.35)", animationDelay: "1.1s" }} />
+
                     {/* Main Image Frame with large top-right rounded corner */}
                     <div className="relative w-full h-[440px] sm:h-[520px] lg:h-[580px] rounded-3xl rounded-tr-[110px] lg:rounded-tr-[140px] overflow-hidden shadow-2xl ring-4 ring-white/15 bg-white">
-                      <Image
+                      <ImageTransition
                         src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1000&q=80"
                         alt="Security and workplace attendance supervisor"
-                        fill
-                        className="object-cover object-top"
+                        className="absolute inset-0 w-full h-full"
                         sizes="(min-width: 1024px) 460px, 90vw"
-                        priority
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent pointer-events-none" />
                     </div>
                   </div>
                 </div>
-
-=======
-        {/* ===================== MID IMAGE BAND (HRS-style) ===================== */}
-        <section className="relative overflow-hidden py-0" style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}>
-          <div className="container-site py-20 lg:py-28">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-              <div className="flex flex-col justify-center order-1">
-                <p className="text-sm font-semibold tracking-[0.14em] uppercase text-[#B9B7FF] mb-4">Why it matters</p>
-                <h2 className="text-2xl md:text-3xl font-bold text-white leading-tight mb-4 tracking-tight">
-                  Real-time attendance. Zero new hardware.
-                </h2>
-                <p className="text-white/70 text-[15px] leading-relaxed mb-8 max-w-md">
-                  Attendance 360 turns the cameras you already own into a live attendance system — with unregistered-face alerts and ERP sync built in.
-                </p>
-                <Link href="/book-a-demo" className="btn-primary !bg-white !text-[var(--color-primary)] hover:!bg-[#F0EFFF] self-start !shadow-none">
-                  Book a Free Demo <IconArrow />
-                </Link>
-              </div>
-              <div className="order-2">
-                <ShapeImagePanel
-                  src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&q=80"
-                  alt="Security and monitoring technology"
-                />
->>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
               </div>
             </div>
           </div>
@@ -544,7 +519,7 @@ export default function HomePage() {
 
         {/* ===================== WHO IT'S FOR — with images ===================== */}
         <section className="section-y relative overflow-hidden">
-          <div className="shape-deco shape-diamond anim-shape" style={{ width: 64, height: 64, top: "12%", right: "6%" }} />
+           <div className="shape-deco shape-star anim-shape" style={{ width: 64, height: 64, top: "12%", right: "6%" }} />
           <div className="bubble anim-float-b anim-pulse" style={{ width: 180, height: 180, bottom: "5%", left: "2%", background: "radial-gradient(circle, rgba(185,183,255,0.3) 0%, transparent 70%)" }} />
 
           <div className="container-site relative z-10">
@@ -556,12 +531,12 @@ export default function HomePage() {
               {AUDIENCES.map((a) => (
                 <div key={a.title} className="card overflow-hidden flex flex-col group">
                   <div className="relative h-40 w-full overflow-hidden">
-                    <Image
+                    <ImageTransition
                       src={a.img}
                       alt={a.title}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="absolute inset-0 w-full h-full"
                       sizes="280px"
+                      scale={1.1}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                   </div>
@@ -598,19 +573,11 @@ export default function HomePage() {
                 ].map((s) => (
                   <div
                     key={s.label}
-<<<<<<< HEAD
                     className="rounded-[20px] p-5 sm:p-7 md:p-8 text-center transition-transform hover:-translate-y-1 duration-300"
                     style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}
                   >
                     <p className="text-3xl md:text-4xl font-bold text-white mb-1 tracking-tight">{s.value}</p>
                     <p className="text-sm md:text-base text-white/65">{s.label}</p>
-=======
-                    className="rounded-[20px] p-6 text-center transition-transform hover:-translate-y-1 duration-300"
-                    style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}
-                  >
-                    <p className="text-2xl md:text-3xl font-bold text-white mb-1 tracking-tight">{s.value}</p>
-                    <p className="text-sm text-white/65">{s.label}</p>
->>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
                   </div>
                 ))}
               </div>
@@ -618,42 +585,77 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ===================== FINAL CTA — HRS orange-style band ===================== */}
-        <section className="relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[400px]">
-            <div className="flex flex-col justify-center px-8 md:px-14 lg:px-16 py-16 relative overflow-hidden" style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}>
-              <div className="shape-deco shape-star anim-shape" style={{ width: 80, height: 80, top: "12%", right: "10%", backgroundColor: "#B9B7FF", opacity: 0.2 }} />
-              <div className="shape-deco shape-diamond anim-shape-alt" style={{ width: 50, height: 50, bottom: "18%", left: "8%", backgroundColor: "#8582F2", opacity: 0.2 }} />
-              <div className="bubble anim-float-c" style={{ width: 120, height: 120, top: "40%", right: "15%", background: "radial-gradient(circle, rgba(185,183,255,0.25) 0%, transparent 70%)" }} />
+        {/* ===================== FINAL CTA — Overhanging Banner (Mirroring Why It Matters, Image Left) ===================== */}
+        <section className="relative py-14 md:py-20 lg:py-24 bg-[var(--color-bg)] overflow-visible">
+          <div
+            className="w-full relative shadow-sm pb-16 md:pb-20 lg:pb-24"
+            style={{ background: "linear-gradient(145deg, #4E46D7 0%, #403CB5 100%)" }}
+          >
+            {/* Subtle background ambient bubbles and shapes */}
+            <div className="shape-deco shape-star anim-shape" style={{ width: 80, height: 80, top: "12%", right: "10%", backgroundColor: "#B9B7FF", opacity: 0.2 }} />
+            <div className="shape-deco shape-star anim-shape-alt" style={{ width: 50, height: 50, bottom: "18%", left: "8%", backgroundColor: "#8582F2", opacity: 0.2 }} />
+            <div className="bubble" style={{ width: 300, height: 300, top: "-40%", left: "4%", background: "radial-gradient(circle, rgba(255,255,255,0.09) 0%, transparent 70%)" }} />
+            <div className="bubble" style={{ width: 240, height: 240, bottom: "-30%", right: "38%", background: "radial-gradient(circle, rgba(185,183,255,0.12) 0%, transparent 70%)" }} />
 
-              <div className="relative z-10">
-                <h2 className="text-2xl md:text-3xl lg:text-[2.1rem] font-bold text-white tracking-tight leading-tight max-w-md mb-4">
-                  See it working on your own cameras.
-                </h2>
-                <p className="text-white/70 text-[15px] md:text-base max-w-md mb-8 leading-relaxed">
-                  Book a free demo — we&apos;ll show you Attendance 360 live, on a setup similar to yours.
-                </p>
-                <div className="flex flex-wrap gap-3">
-                  <Link href="/book-a-demo" className="btn-primary !bg-white !text-[var(--color-primary)] hover:!bg-[#F0EFFF] !shadow-none">
-                    Book a Free Demo <IconArrow />
-                  </Link>
-                  <Link href="/become-a-partner" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-white/40 text-white font-semibold text-[0.9375rem] hover:bg-white/10 transition-colors">
-                    Become a Partner
-                  </Link>
+            <div className="container-site relative z-10 py-10 md:py-14 lg:py-16">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                
+                {/* Left Column: Prominent Overhanging Image with HRS-style curve (top-left) */}
+                <div className="lg:col-span-5 relative flex justify-center lg:justify-start mt-4 lg:mt-0 order-2 lg:order-1">
+                  <div className="relative w-full max-w-[460px] lg:max-w-[500px] -mt-4 sm:-mt-6 lg:-mt-32 lg:-mb-24 img-bubble-wrap">
+                    {/* Large organic blob — amber/gold */}
+                    <div className="img-bubble-blob anim-blob-morph-alt" style={{ width: 450, height: 450, top: "-22%", left: "-28%", background: "linear-gradient(315deg, rgba(255,217,61,0.3) 0%, rgba(255,232,141,0.1) 55%, transparent 78%)", animationDelay: "1.5s" }} />
+                    {/* Medium organic blob — coral */}
+                    <div className="img-bubble-blob anim-blob-morph" style={{ width: 310, height: 310, bottom: "-4%", right: "-24%", background: "linear-gradient(45deg, rgba(255,107,107,0.25) 0%, rgba(255,180,180,0.08) 55%, transparent 78%)", animationDelay: "0s" }} />
+                    {/* Glass bubble */}
+                    <div className="img-bubble-glass anim-bubble-drift-alt" style={{ width: 85, height: 85, top: "2%", right: "6%", background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)" }} />
+                    {/* Orbit ring */}
+                    <div className="img-bubble-ring anim-ring-spin" style={{ width: 540, height: 540, top: "-28%", left: "-32%", borderColor: "rgba(255,217,61,0.15)", animationDirection: "reverse" }} />
+                    {/* Colored dots */}
+                    <div className="img-bubble-dot anim-dot-pulse" style={{ width: 14, height: 14, top: "3%", right: "4%", background: "linear-gradient(135deg, #4ECDC4, #7EDDD6)", boxShadow: "0 0 10px rgba(78,205,196,0.4)", animationDelay: "0.7s" }} />
+                    <div className="img-bubble-dot anim-dot-pulse" style={{ width: 12, height: 12, bottom: "14%", left: "3%", background: "linear-gradient(135deg, #FFD93D, #FFE88D)", boxShadow: "0 0 10px rgba(255,217,61,0.4)", animationDelay: "1.5s" }} />
+
+                    {/* Main Image Frame with large top-left rounded corner */}
+                    <div className="relative w-full h-[440px] sm:h-[520px] lg:h-[580px] rounded-3xl rounded-tl-[110px] lg:rounded-tl-[140px] overflow-hidden shadow-2xl ring-4 ring-white/15 bg-white">
+                      <ImageTransition
+                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1000&q=80"
+                        alt="Professional ready for the future"
+                        className="absolute inset-0 w-full h-full"
+                        sizes="(min-width: 1024px) 460px, 90vw"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent pointer-events-none" />
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </div>
 
-            <div className="relative min-h-[300px] lg:min-h-full">
-              <Image
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1000&q=80"
-                alt="Professional ready for the future"
-                fill
-                className="object-cover object-top"
-                sizes="50vw"
-              />
-              {/* Soft purple overlay edge */}
-              <div className="absolute inset-0 lg:bg-gradient-to-r from-[#403CB5]/30 to-transparent" />
+                {/* Right Column: Adjusted Text */}
+                <div className="lg:col-span-7 flex flex-col justify-center text-left py-2 order-1 lg:order-2">
+                  <p className="text-xs md:text-sm font-bold tracking-[0.18em] uppercase text-[#B9B7FF] mb-3.5">
+                    Live Demo
+                  </p>
+                  <h2 className="text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-white leading-[1.14] mb-4 tracking-tight">
+                    See it working on your own cameras.
+                  </h2>
+                  <p className="text-white/85 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
+                    Book a free demo — we&apos;ll show you Attendance 360 live, on a setup similar to yours.
+                  </p>
+                  <div className="flex flex-wrap gap-4 items-center">
+                    <Link
+                      href="/book-a-demo"
+                      className="inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-white text-[var(--color-primary)] font-bold text-[15px] shadow-lg shadow-black/15 hover:bg-[#F0EFFF] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
+                    >
+                      Book a Free Demo <IconArrow />
+                    </Link>
+                    <Link
+                      href="/become-a-partner"
+                      className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-white/80 text-white font-semibold text-[15px] hover:bg-white/10 hover:border-white transition-all duration-200"
+                    >
+                      Become a Partner
+                    </Link>
+                  </div>
+                </div>
+
+              </div>
             </div>
           </div>
         </section>

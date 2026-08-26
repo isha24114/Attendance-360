@@ -10,12 +10,8 @@
   "dependencies": {
     "next": "15.2.4",
     "react": "^19.0.0",
-<<<<<<< HEAD
-    "react-dom": "^19.0.0"
-=======
     "react-dom": "^19.0.0",
     "styled-jsx": "^5.1.7"
->>>>>>> 145554259a0203473943eefda1a8dc92ac26e8a0
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
